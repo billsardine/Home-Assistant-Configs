@@ -1,1 +1,1 @@
-# template
+# Home Assistant related configs
